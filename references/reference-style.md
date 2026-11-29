@@ -1,22 +1,22 @@
-# Stilske reference: četiri kratka vertikalna videa
+# Style references: four short vertical videos
 
-Korisnik je 11.10.2026. dostavio četiri engleska MP4 primera kao referencu za buduće sopstvene editove. Analiza je zasnovana na pregledanim kadrovima u približno trominutnim kontakt listovima (uzorak na svake 3 s) i automatski detektovanim većim promenama scene. Ta detekcija ne broji sve animacije, titlove niti zvučne akcente. Reference opisuju postupak, ne daju dozvolu za preuzimanje njihovog sadržaja.
+On 2026-10-11 the user supplied four English MP4 examples as references for their own future edits. The analysis is based on frames reviewed in contact sheets (sampled every 3 s) and automatically detected major scene changes. That detection does not count every animation, caption or sound accent. The references describe a method; they do not grant permission to reuse their content.
 
-## Šta koristiti
+## What to take from each
 
-1. **Primer 1** (`SnapInsta.to_AQN4fJYJ6vU...mp4`, oko 35,5 s): najbliži traženom rasporedu. Govornik ostaje u donjem delu, iznad njega je jedna dominantna ideja: logo, interfejs ili kratak vizuelni dokaz. Gore ima dosta čistog belog ili crnog prostora. Veliki titl stoji blizu veze dva dela. Povremeni veći grafički insert pruža promenu ritma.
-2. **Primer 2** (`SnapInsta.to_AQPP2aceViuo...mp4`, oko 50,6 s): isti osnovni raspored, sa jasnim etapama koje označavaju veliki serifni naslovi i fokusirani ekrani alata. U nekim trenucima govornik se vraća bliže celom kadru. Koristi kao referencu za hijerarhiju tipografije i prelaz između objašnjenja i demonstracije.
-3. **Primer 3** (`SnapInsta.to_AQNQT2GCq8U...mp4`, oko 38,7 s): brži ritam, česti puni kadrovi sajta ili rezultata, energičniji grafički akcenti. Koristi kada izgovorena tvrdnja traži prikaz dokaza ili proizvoda preko celog ekrana.
-4. **Primer 4** (`SnapInsta.to_AQPNGk5c-Wb0...mp4`, oko 29,6 s): više kratkih insertova i filmskog B-rolla, uz povratak govorniku. Koristi kao referencu za raznovrsnost kadra i povratak na lice.
+1. **Example 1** (`SnapInsta.to_AQN4fJYJ6vU...mp4`, about 35.5 s): closest to the requested layout. The speaker stays in the lower part; above them is one dominant idea: a logo, an interface or a short piece of visual proof. There is plenty of clean white or black space on top. A large caption sits near the seam between the two parts. An occasional larger graphic insert changes the rhythm.
+2. **Example 2** (`SnapInsta.to_AQPP2aceViuo...mp4`, about 50.6 s): the same base layout, with clear stages marked by large serif titles and focused tool screens. At times the speaker returns closer to full frame. Use it as the reference for type hierarchy and the transition between explanation and demonstration.
+3. **Example 3** (`SnapInsta.to_AQNQT2GCq8U...mp4`, about 38.7 s): faster rhythm, frequent full-frame site or result shots, more energetic graphic accents. Use it when a spoken claim needs full-screen proof or a product shot.
+4. **Example 4** (`SnapInsta.to_AQPNGk5c-Wb0...mp4`, about 29.6 s): more short inserts and cinematic B-roll, with returns to the speaker. Use it as the reference for shot variety and coming back to the face.
 
-## Primena na Baneov edit
+## Applying it to Bane's edit
 
-- Iz primera 1 i 2 uzmi čist raspored kada je split screen koristan: vidljiv govornik, jedan čitljiv gornji vizual, velika reč titla i jasan predmet pažnje. HyperFrames animacija treba da dovede pogled do tačne stavke koju govornik pominje.
-- Iz primera 3 i 4 uzmi smenu sa punim kadrom govornika ili stvarnog rezultata, stranice i primera. Važnu izjavu istakni punim kadrom govornika; rezultat pokaži preko celog ekrana kada u splitu nije dovoljno čitljiv. Raspored menjaj prema govoru, bez fiksnog redosleda sekcija.
-- U celom videu održavaj namerni motion. Neka svaki dvosekundni segment sadrži vizuelni događaj ili nastavak pokreta koji vodi pažnju, ali ostavi vremena da se bitna informacija pročita. Izbegni statične serije screenshotova i mehanički zum na svakom rezu.
-- Promene kadra u primerima često dolaze u razmacima oko 1–3 s, ali poneki prikaz traje duže. **Storyboard je obavezno podeljen na intervale od 2 s; edit ne mora da seče na svake 2 s.** Klikovi i otvaranja treba da se dese na odgovarajuću izgovorenu reč.
-- Prenesi vizuelni jezik na srpski govor: jedna reč titla po pojavi, uz dovoljno trajanja za duže srpske reči. Ne kopiraj engleske natpise ili izraze. Ako reč ne može čitljivo stati u jednu liniju, prilagodi veličinu ili prelom bez skrivanja važnog dela slike.
-- Korisnikova aktuelna royal plava i midnight paleta, 5–10% nevidljive bezbedne margine, bezbedna pozicija titla i originalna boja govornika/profila imaju prednost nad bojama i rasporedom iz referenci. Za Baneove grafike biraj Helveticu, a Playfair Display kada naslov traži izraženiji stil.
-- Za zvuk primeri služe samo kao polazna referenca. Pre preuzimanja određenog SFX obrasca proveri ga u samom snimku, pa stavi diskretan klik/otvaranje samo ako prati radnju.
+- From examples 1 and 2, take the clean layout when a split screen helps: visible speaker, one readable top visual, a large caption word and a clear subject of attention. The HyperFrames animation should lead the eye to the exact item the speaker mentions.
+- From examples 3 and 4, take the alternation with full-frame speaker or the real result, page or example. Emphasize a key statement with a full-frame speaker; show a result full screen when it is not readable in the split. Change layout according to the speech, not a fixed section order.
+- Keep intentional motion throughout. Every 2-second segment should contain a visual event or a continued motion that guides attention, while leaving time to read important information. Avoid static screenshot series and a mechanical zoom on every cut.
+- Shot changes in the examples often come 1–3 s apart, but some views last longer. **The storyboard is always split into 2 s intervals; the edit does not have to cut every 2 s.** Clicks and opens should land on the matching spoken word.
+- Carry the visual language over to Serbian speech: one caption word per appearance, with enough duration for longer Serbian words. Do not copy English captions or phrases. If a word cannot fit readably on one line, adjust size or wrapping without hiding an important part of the picture.
+- The user's current royal blue and midnight palette, the 5–10% invisible safe margin, safe caption placement and the original color of the speaker and profile override the colors and layout of the references. Use Playfair Display for Bane's graphics and Montserrat for captions.
+- For sound, the examples are only a starting point. Before adopting a specific SFX pattern, confirm it in the recording itself, then add a subtle click or open sound only when it follows an action.
 
-Pri izradi novog videa najpre objasni korisniku koje karakteristike ovih primera predlažeš za njegov materijal, zatim napravi dvosekundni storyboard i konkretnu listu potrebnih vizuala. Ne podrazumevaj da treba rekonstruisati ceo tuđi video.
+When starting a new video, first tell the user which traits of these examples you propose for their material, then build the 2-second storyboard and a concrete list of required visuals. Never assume someone else's whole video should be rebuilt.

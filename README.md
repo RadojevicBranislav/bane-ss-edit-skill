@@ -1,6 +1,6 @@
 # Bane video-edit skills
 
-Pet projektnih skillova za Baneove vertikalne video formate. Svaki skill ima svoj `SKILL.md`; povezane reference i primeri nalaze se u istom folderu. Korisnikove instrukcije za konkretan video uvek imaju prednost.
+Dvanaest projektnih skillova za Baneove video formate (vertikalne i 16:9). Svaki skill ima svoj `SKILL.md`; povezane reference i primeri nalaze se u istom folderu. Korisnikove instrukcije za konkretan video uvek imaju prednost.
 
 | Skill | Format |
 | --- | --- |
@@ -9,9 +9,18 @@ Pet projektnih skillova za Baneove vertikalne video formate. Svaki skill ima svo
 | [bane-ss-edit](skills/bane-ss-edit/SKILL.md) | Talking head sa punim kadrom, split screen demonstracijama i titlovima |
 | [kodovi-edit](skills/kodovi-edit/SKILL.md) | Numerisane AI komande, demonstracije unosa i rezultata, titlovi i završni profil |
 | [ne-gpt-za-sve](skills/ne-gpt-za-sve/SKILL.md) | Talking head sa kategorijama i karticama za ikone alata |
+| [bane-editing-effects](skills/bane-editing-effects/SKILL.md) | Automatsko prepoznavanje mesta za animacije u talking-head montaži |
+| [bane-longform](skills/bane-longform/SKILL.md) | 16:9 long-form u "Byte" stilu sa living screencast scenama |
+| [clawd-edit](skills/clawd-edit/SKILL.md) | Split screen sa Clawd animacijom u gornjem delu |
+| [effects-editing](skills/effects-editing/SKILL.md) | Montaža sa 45 efekata iz spoljnog [effects](https://github.com/Vibha-Ramprakash/claude-video-effects) skilla |
+| [just-ai-format](skills/just-ai-format/SKILL.md) | Zeleni "just AI" stil |
+| [novi-yt-editing](skills/novi-yt-editing/SKILL.md) | 16:9 YouTube stil sa dokazima na ekranu |
+| [podcast-clip-edit](skills/podcast-clip-edit/SKILL.md) | Čist podcast klip stil |
 
 Folder `skills/` je spreman za instalaciju kao kolekcija Codex/Claude skillova. Skillovi opisuju postupak i izgled; izvorni snimci, eksporti i privatni mediji nisu uključeni.
 
-Ranije objavljeni `bane-ss-edit` ostaje i u korenu repozitorijuma radi postojećih linkova; zbirka u `skills/` sadrži njegovu kopiju zajedno sa ostala četiri stila.
+Ranije objavljeni `bane-ss-edit` ostaje i u korenu repozitorijuma radi postojećih linkova; zbirka u `skills/` sadrži njegovu kopiju zajedno sa ostalim stilovima.
 
 `bane-ss-edit` sadrži primerne HyperFrames JSON šablone u `references/hyperframes-templates/`; njihova Apache 2.0 licenca je sačuvana u tom folderu.
+
+Zvučni efekti, referentni kadrovi tuđih videa i snimci ulogovanih naloga nisu uključeni; skillovi koji ih pominju očekuju lokalne kopije.

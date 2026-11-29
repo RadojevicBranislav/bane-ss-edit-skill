@@ -1,33 +1,33 @@
-# Storyboard i prijem materijala
+# Storyboard and asset intake
 
-## Jedno početno pitanje za materijal
+## One opening request for material
 
-Kada nedostaje više resursa, pitaj ih zajedno, po redosledu u kom blokiraju storyboard. Dobar format:
+When several assets are missing, ask for them together, in the order they block the storyboard. A good format (write it to the user in their language, usually Serbian):
 
-> Pošalji mi pre početka: (1) originalni video i, ako postoji, transkript; (2) linkove ili screenshotove svih stranica i tačan redosled klikova; (3) logo, završni profil i tekst završnog poziva; (4) nekoliko editovanih videa koji pokazuju željeni ritam, titlove, split screen, klikove i zvuk. Napiši šta od toga tek stiže. Predložiću ti i dodatne vizuale koji su potrebni, pa ću prikazati storyboard u intervalima od po 2 sekunde.
+> Before I start, please send: (1) the original video and a transcript if you have one; (2) links or screenshots of every page and the exact click order; (3) your logo, end-frame profile and the closing call-to-action text; (4) a few edited videos that show the rhythm, captions, split screen, clicks and sound you want. Tell me which of these are still coming. I'll also propose any extra visuals we need, then show you a storyboard in 2-second intervals.
 
-Prilagodi pitanje već poznatom stanju. Ako je korisnik već poslao video, linkove ili slike, navedi da su primljeni i pitaj samo za praznine. Ako URL vodi ka nalogu koji agent ne može otvoriti, traži korisnikov screenshot ili screen recording umesto nagađanja.
+Adapt the request to what is already known. If the user already sent the video, links or images, say they were received and ask only for the gaps. If a URL leads to an account the agent cannot open, ask for the user's screenshot or screen recording instead of guessing.
 
-Kada korisnik pošalje referentne editovane videe, izdvoji konkretne obrasce: odnos visine govornika i ekrana, tempo promene vizuala, poziciju i veličinu jedne reči, trajanje zuma/klika, SFX, kontrast i završni kadar. Kaži koje elemente predlažeš da preuzmeš kao stil, a koje treba prilagoditi njegovom sadržaju. Referenca ne zamenjuje izvorni snimak, transkript ni njegove konkretne assete.
+When the user sends edited reference videos, pull out concrete patterns: speaker-to-screen height ratio, visual change tempo, position and size of the single caption word, zoom/click duration, SFX, contrast and the end frame. Say which elements you propose to adopt as style and which need adapting to their content. A reference never replaces the source footage, transcript or their actual assets.
 
-Pre storyboard tabele predloži kratku listu vizuala za dostavu. Za svaki navedi **tačno šta treba poslati**, vremenski interval i namenu: početnu i otvorenu stranicu, ekran sa vidljivim dugmetom, kratko snimanje toka klika ili završni screenshot profila. Za teme poput poruka, termina i podsetnika ponudi prepoznatljive detalje: logotipe kanala koje korisnik stvarno pominje, anonimizovanu poruku pacijenta, kalendar i primer podsetnika. Objasni šta konkretan asset pokazuje bolje od generičke grafike; ne pretpostavljaj koje aplikacije ordinacija koristi. Razdvoji „neophodno za tačnost” od „opciono za jači vizuelni efekat”. Ne traži korisnikov screenshot ako isti javni ekran možeš pouzdano snimiti browserom.
+Before the storyboard table, propose a short list of visuals to supply. For each one state **exactly what to send**, the time interval and the purpose: the start page and the opened page, a screen with the button visible, a short click-flow recording, or the end-frame profile screenshot. For topics like messages, appointments and reminders, offer recognizable details: logos of channels the user actually mentions, an anonymized patient message, a calendar and a sample reminder. Explain what a concrete asset shows better than a generic graphic; never assume which apps a practice uses. Separate "required for accuracy" from "optional for stronger visuals". Do not ask for a screenshot of a public screen you can reliably capture with the browser yourself.
 
-## Storyboard tabela
+## Storyboard table
 
-| Vreme (2 s) | Izgovoreno i cilj poruke   | Tip kadra                   | Govornik / ekran / grafika i izvor                | Vizuelni događaj ili nastavak pokreta           | Titl                                 | SFX                       | Predlog vizuala za dostavu / status |
-| ----------- | -------------------------- | --------------------------- | ------------------------------------------------- | ----------------------------------------------- | ------------------------------------ | ------------------------- | ----------------------------------- |
-| 00:00–00:02 | Stvarno izgovoreni smisao  | Pun govornik                | Izvorni snimak                                    | Hook tekst centriran oko 10% visine iznad glave | Jedna reč na trupu, van lica         | Samo ako služi radnji     | Nije potreban / nedostaje           |
-| 00:02–00:04 | Sledeća misao ili nastavak | Pun govornik ili split      | Govornik + konkretan URL, screenshot ili dijagram | Drugi hook ili nastavak tačne radnje            | Jedna reč u provereno slobodnoj zoni | Diskretan klik po potrebi | Tačan asset / potvrđeno / nedostaje |
-| 00:04–00:06 | Važna izjava ili rezultat  | Pun govornik ili pun vizual | Izvorni snimak ili dokaz koji se prikazuje        | Promena fokusa, ulaz dokaza ili nastavak radnje | Jedna reč u slobodnoj zoni           | Po potrebi                | Tačan asset / potvrđeno / nedostaje |
+| Time (2 s)  | Spoken meaning and goal      | Shot type                   | Speaker / screen / graphic and source         | Visual event or continued motion             | Caption                         | SFX                      | Visual to supply / status         |
+| ----------- | ---------------------------- | --------------------------- | --------------------------------------------- | -------------------------------------------- | ------------------------------- | ------------------------ | --------------------------------- |
+| 00:00–00:02 | What is actually said        | Full speaker                | Source footage                                | Hook text centered ~10% of height above head | One word on torso, off face     | Only if it serves action | Not needed / missing              |
+| 00:02–00:04 | Next thought or continuation | Full speaker or split       | Speaker + specific URL, screenshot or diagram | Second hook or continuation of the action    | One word in a checked free zone | Subtle click if needed   | Exact asset / confirmed / missing |
+| 00:04–00:06 | Key statement or result      | Full speaker or full visual | Source footage or the proof being shown       | Focus shift, proof entering, or continuation | One word in a free zone         | If needed                | Exact asset / confirmed / missing |
 
-Storyboard treba da pokrije ceo snimak bez praznina: 00:00–00:02, 00:02–00:04, redom do kraja; poslednji interval sme biti kraći od 2 s. Sačuvaj kontinuitet vizuala kroz susedne redove kada se ista radnja nastavlja; granica reda nije obavezan rez. Za svaki asset sačuvaj poreklo i izgovoreni trenutak u kom postaje relevantan. Grafiku zabeleži kao ideju i tekst od nekoliko reči, ne kao generički ukras. Razdvoji stvarni screen recording od grafičke rekonstrukcije UI koraka.
+The storyboard covers the whole recording with no gaps: 00:00–00:02, 00:02–00:04, and so on to the end; the last interval may be shorter than 2 s. Keep visual continuity across neighboring rows when the same action continues; a row boundary is not a required cut. For every asset record its source and the spoken moment it becomes relevant. Note a graphic as an idea plus a few words of text, not as generic decoration. Distinguish real screen recordings from graphic reconstructions of UI steps.
 
-Za svaki red proveri šta gledalac vidi da se menja ili nastavlja. Ako je važan citat ili dokaz namerno miran, neka dinamiku nose govornikov pokret, otkrivanje teksta ili smislen prelaz u sledeći kadar; ne dodaj mehanički pokret koji odvlači pažnju.
+For every row, check what the viewer sees change or continue. If an important quote or proof is deliberately still, let the speaker's movement, a text reveal or a meaningful transition to the next shot carry the energy; do not add mechanical motion that distracts.
 
-## Kontrolna lista za odobrenje storyboarda
+## Storyboard approval checklist
 
-- Da li svaka sekcija prikazuje baš ono što se tada izgovara?
-- Da li su linkovi, UI koraci i završni profil tačni?
-- Da li 5–10% bezbedna margina čuva sve bitne elemente, a hook i titlovi ostaju van lica i usta kroz kretanje govornika?
-- Da li su rekonstrukcije jasno označene u projektnim beleškama?
-- Da li je korisnik odobrio storyboard ili je zatražio izmene pre gradnje?
+- Does every section show exactly what is being said at that moment?
+- Are the links, UI steps and end profile correct?
+- Does the 5–10% safe margin protect every important element, and do hook and captions stay off the face and mouth as the speaker moves?
+- Are reconstructions clearly labeled in the project notes?
+- Has the user approved the storyboard, or asked for changes before the build?

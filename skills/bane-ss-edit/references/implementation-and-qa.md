@@ -1,45 +1,45 @@
-# Implementacija i QA
+# Implementation and QA
 
-## 1. Priprema izvora
+## 1. Prepare the source
 
-Pročitaj repozitorijumski `AGENTS.md` i lokalne `/hyperframes` i Remotion skillove koji odgovaraju poslu. Utvrdi rezoluciju, codec, fps, trajanje i audio izvora. Ako browser ne seekuje HEVC/10-bit snimak pouzdano, napravi H.264/yuv420p preglednu kopiju sa stalnim fps i očuvanim audiom; original sačuvaj. `ffprobe` treba da potvrdi isti broj frejmova i fps za original i preglednu kopiju. Trajanje kompozicije veži za stvaran broj dostupnih frejmova, da poslednji frejm ne traži sliku izvan fajla.
+Read the repo's `CLAUDE.md` / `AGENTS.md` and load the `/hyperframes` and `remotion:*` skills that fit the job. Find the source resolution, codec, fps, duration and audio. If the browser does not seek an HEVC / 10-bit recording reliably, make an H.264 / yuv420p preview copy at constant fps with the audio kept; keep the original. `ffprobe` must confirm the same frame count and fps for the original and the preview copy. Tie the composition duration to the real number of available frames so the last frame never asks for an image beyond the file.
 
-Napravi transkript sa vremenima **po reči**. Preslušaj i ručno popravi očigledne greške, naročito naziv proizvoda, komandu, URL i vlastita imena. Nemoj izmišljati izgovoreni tekst. Reč prikazuj samo tokom njenog govornog intervala.
+Make a transcript with **per-word** timings (local Whisper, `npx hyperframes transcribe`, or the `media-use` skill). Listen and fix obvious errors by hand, especially product names, commands, URLs and proper names. Never invent spoken text. Show a word only during its spoken interval.
 
-Kada korisnik prijavi dupliranje, prvo utvrdi da li se ponavlja govor, video kadar ili samo tekst u grafici/titlu. Izoluj kratak audio isečak oko navedenih reči; automatski transkript celog snimka može da preskoči tihi pogrešan početak, pa odsustvo duplikata u transkriptu nije dokaz da ga nema. Uporedi lokalnu transkripciju tog isečka sa zvukom i pronađi granice po pauzama. Ako je višak izgovoren, odstrani isti vremenski interval iz videa i zvuka, po mogućnosti na granicama frejmova; zatim pomeri sva kasnija vremena scena, titlova, animacije, SFX i završnog kadra. Proveri trajanje, broj frejmova i kratak audio isečak posle reza. Ako se duplira samo tekst, ispravi odgovarajući sloj bez sečenja govora.
+When the user reports a duplication, first find out whether the speech, the video frame, or only the text in a graphic / caption repeats. Isolate a short audio clip around the named words; an automatic transcript of the whole recording can skip a quiet false start, so a transcript without a duplicate is not proof there is none. Compare a local transcription of that clip with the sound and find the boundaries at pauses. If the extra part was spoken, remove the same time range from video and audio, ideally on frame boundaries; then shift every later time for scenes, captions, animation, SFX and the end frame. Check duration, frame count and a short audio clip after the cut. If only the text duplicates, fix that layer without cutting speech.
 
-## 2. Asseti i zajednički manifest
+## 2. Assets and the shared manifest
 
-Otvori dostavljene URL-ove u browseru i snimi relevantna stanja ekrana. Za korisnički nalog koristi korisnikov screenshot ili recording. Kadriraj izvor tako da tekst ostane čitljiv i u planiranom split ili punom kadru, uz 5–10% nevidljive bezbedne margine. Zum na klik usmeri na tačan UI element, pa se vrati u čitljiv raspored. Pre generičke grafike proveri da li stvarni logotip kanala, anonimizovana poruka ili primer podsetnika mogu jasnije da pokažu izgovorenu situaciju.
+Open the supplied URLs in the built-in browser and capture the relevant screen states. For the user's own account use their screenshot or recording. Crop the source so text stays readable in the planned split or full frame, with a 5–10% invisible safe margin. Aim a click zoom at the exact UI element, then return to a readable layout. Before a generic graphic, check whether a real channel logo, an anonymized message or a sample reminder can show the spoken situation more clearly.
 
-Sačuvaj zajednički manifest sekcija (`start`, `end`, asset, tip, izgovoreni cue) i manifest radnji (`time`, pozicija u kompoziciji, radnja, SFX). Drži koordinate u jednom referentnom sistemu 1080 × 1920 i deli ih između HyperFramesa i Remotiona. Obeleži šta je realan snimak, a šta rekonstrukcija.
+Save a shared section manifest (`start`, `end`, asset, type, spoken cue) and an action manifest (`time`, position in the composition, action, SFX). Keep coordinates in one 1080 × 1920 reference system shared by HyperFrames and Remotion. Mark what is real footage and what is a reconstruction.
 
-## 3. HyperFrames animacija
+## 3. HyperFrames animation
 
-HyperFrames neka upravlja ekranima, grafičkim sekcijama, klikovima, otvaranjima, marker potezima i po potrebi prompt barom. Motion treba da prati govor: prvi smislen element ulazi ubrzo po početku sekcije, zatim fokus na element, kratak click/press i otvaranje, pa miran kadar za čitanje. Kursor je vidljiv samo kada pomaže; tokom kucanja se sklanja s reči, vraća na dugme za slanje i prati ga suptilan SFX. Ključni položaji i prelazi moraju biti seek-safe.
+HyperFrames handles screens, graphic sections, clicks, opens, marker strokes and the prompt bar when needed. Motion follows the speech: the first meaningful element enters soon after the section starts, then focus on the element, a short click / press and the open, then a calm shot for reading. The cursor is visible only when it helps; while typing it moves off the words, returns to the send button and gets a subtle SFX. Key positions and transitions must be seek-safe.
 
-Za svaku izmenjenu `.html` kompoziciju pokreni `npx hyperframes lint` i `npx hyperframes check` pre previewa. Ispravi greške; upozorenja proceni prema stvarnom rasporedu. Uporedi više timestampova s odobrenim storyboardom.
+For every changed `.html` composition run `npx hyperframes lint` and `npx hyperframes check` before previewing. Fix errors; judge warnings against the real layout. Compare several timestamps against the approved storyboard.
 
-## 4. Remotion kompozicija
+## 4. Remotion composition
 
-Remotion sklapa govor, promene rasporeda kadra, vizuale, titlove i zvuk. Talking-head video i audio ostaju sinhronizovani kroz pun kadar govornika, split i pun kadar vizuala, uključujući rezove koje je korisnik zatražio. Donji split kadar obuhvata približno polovinu videa; nad njim je grafika na korisnikovoj aktuelnoj paleti. Caption komponenta dobija `useCurrentFrame()` i pronalazi aktivnu reč po vremenu. Pozicije hooka i svake vrste titla odredi prema stvarnom položaju glave, lica i ključnog grafičkog sadržaja na više kadrova; ne uzimaj jednu stalnu koordinatu zdravo za gotovo. Ne ubacuj titlove u sam screenshot.
+Remotion assembles the speech, layout changes, visuals, captions and sound. The talking-head video and audio stay in sync across full speaker, split and full visual, including any cuts the user asked for. The lower split panel covers about half the video, with graphics above on the user's current palette. The caption component uses `useCurrentFrame()` and finds the active word by time. Set hook and caption positions from the real position of head, face and key graphic content across several frames; never assume one fixed coordinate. Do not bake captions into the screenshot.
 
-Ako se pri prelazu pun kadar → split javlja zastajkivanje, proveri da li kompozicija na granici uslovno uklanja i ponovo montira video ili grafički izvor. Medijske elemente koji treba da teku kroz obe vrste kadra drži montirane na istom vremenskom toku; menjaj masku, položaj ili vidljivost omotača za raspored. Proveri da skriveni sloj zaista ostaje dekodiran u ciljnom okruženju. Uporedi neposredno susedne frejmove pre i posle svakog tipa prelaza i pregledaj Studio reprodukciju; početni beli kadar odmah posle učitavanja ili seeka proveri ponovo kada se medij učita, pa odvoji kašnjenje pregleda od greške u renderu.
+If a full-frame to split transition stutters, check whether the composition conditionally unmounts and remounts the video or graphic source at the boundary. Keep media that must play through both layouts mounted on the same timeline; change the mask, position or wrapper visibility for the layout. Confirm a hidden layer really stays decoded in the target environment. Compare adjacent frames before and after every transition type and watch Studio playback. Re-check an initial white frame right after load or seek once the media has loaded, to separate preview latency from a render bug.
 
-Za MP4 izvore koristi `Video` iz `@remotion/media`, na istoj verziji kao `remotion`. On pri izvozu traži tačan frejm. Stari `Video` iz `remotion` u ovom slučaju je povremeno vraćao frejm nekoliko mesta unazad, a `OffthreadVideo` je ovde padao sa `No frame found at position`. Ako koristiš `@remotion/media`, izbegni tihi fallback na `OffthreadVideo` kada je taj put već pokazao grešku. Za drugačiji format izvora proveri podršku pre izbora dekodera. Pri prelasku sa HTML video elementa na canvas, `object-fit` u CSS-u ne mora raditi: koristi odgovarajući prop ili spoljašnji wrapper sa `overflow: hidden` i eksplicitnim pozicioniranjem da očuvaš izabrani crop lica.
+For MP4 sources use `Video` from `@remotion/media`, on the same version as `remotion`. It requests the exact frame on export. The old `Video` from `remotion` sometimes returned a frame a few positions back in this setup, and `OffthreadVideo` failed here with `No frame found at position`. When using `@remotion/media`, avoid a silent fallback to `OffthreadVideo` once that path has already failed. For other source formats check support before choosing a decoder. When moving from an HTML video element to canvas, CSS `object-fit` may not apply: use the matching prop or an outer wrapper with `overflow: hidden` and explicit positioning to keep the chosen face crop.
 
-Kursor ne sme pokriti komandu ni važan tekst. Završni korisnikov screenshot izuzmi iz grayscale filtera. Sačuvaj originalni audio govornika; zvukovi klikova neka budu tihi i kratki.
+The cursor must not cover a command or important text. Exclude the user's end-frame screenshot from any grayscale filter. Keep the speaker's original audio; click sounds stay quiet and short.
 
-## 5. Provera izvoza
+## 5. Export checks
 
-Kada je korisnik tražio MP4, izvezi u **novi imenovani fajl**; ne prepisuj neuspeo fajl dok novi ne prođe proveru. Ako render pada, pročitaj tačnu grešku, popravi uzrok i ponovi samo potreban korak. Manja konkurentnost rendera može pomoći pri ograničenoj memoriji, ali nije zamena za ispravan dekoder.
+When the user asked for an MP4, export to a **new named file**; do not overwrite a failed file until the new one passes. If the render fails, read the exact error, fix the cause and repeat only the needed step. Lower render concurrency can help with limited memory but is no substitute for a correct decoder. Run long renders in the background.
 
-Proveri:
+Check:
 
-1. `ffprobe`: rezolucija, fps, broj video frejmova, trajanje i AAC/audio tok.
-2. Stvarne kadrove iz punog kadra govornika, split kadra, punog vizuala, sredine UI animacije i završetka; prompt bar proveri ako postoji.
-3. Redosled govornikovih frejmova u odnosu na izvor. Sama činjenica da MP4 ima 30 fps nije dovoljna; kratki povratak na raniji izvorni frejm izgleda kao seckanje. Poredi crop lica na uzastopnim frejmovima u punom kadru i splitu; za split uporedi isti deo izvora nakon skaliranja i kropovanja, jer različita geometrija može lažno pokazati odstupanje od jednog frejma. Posebno traži ponovljene ili zadržane pokretne kadrove.
-4. Audio protiv izvora na početku, u više srednjih sekcija i na kraju; proveri kontinuitet govora, vremenski pomak i delove sa klikovima. AAC trajanje sme neznatno da se razlikuje, ali govor ne sme da preskoči ili zastane.
-5. Završni profil u originalnoj boji i čitljivost svakog jednog titla bez sudara sa licem ili UI tekstom.
+1. `ffprobe`: resolution, fps, video frame count, duration and the AAC / audio stream.
+2. Real frames from the full speaker shot, split shot, full visual, the middle of a UI animation and the ending; check the prompt bar if present.
+3. Speaker frame order against the source. A 30 fps MP4 is not enough on its own; a brief jump back to an earlier source frame looks like stutter. Compare the face crop on consecutive frames in full frame and split; for the split compare the same part of the source after scaling and cropping, because different geometry can falsely show a one-frame offset. Look specifically for repeated or held moving frames.
+4. Audio against the source at the start, in several middle sections and at the end; check speech continuity, time offset and parts with clicks. AAC duration may differ slightly, but speech must not skip or stall.
+5. The end profile in original color, and every caption word readable without colliding with the face or UI text.
 
-Za kvalitetan izvoz možeš koristiti H.264/yuv420p, PNG međukadrove i ograničenu konkurentnost ako memorija to traži; nijedno podešavanje ne zamenjuje proveru redosleda frejmova. Ako browser ne može da se pokrene zbog sandboxa, prijavi konkretnu grešku i upotrebi dozvoljeni način izvršavanja potreban za autorizovani izvoz. Tek nakon provera označi novi fajl kao finalni i pokaži ga korisniku. Stare neuspele izvoze jasno označi kao nevažeće.
+For a quality export you can use H.264 / yuv420p, PNG intermediate frames and limited concurrency if memory requires; no setting replaces checking frame order. If the browser cannot start because of a sandbox, report the exact error and use the permitted way to run the authorized export. Only after the checks, mark the new file as final and show it to the user. Clearly label old failed exports as invalid.
