@@ -1,0 +1,88 @@
+{
+ "cover": {
+  "image": "cover.jpg",
+  "pre_post": false,
+  "headline": "Prestani da pišeš ChatGPT-u",
+  "quotes": "‘Analiziraj ovo’, ‘napravi mi plan’ ili ‘daj mi ideju’",
+  "subline": "Koristiš najpametniji AI na svetu kao početnika",
+  "promise": "Koristi ovih 10 prompta umesto toga:"
+ },
+ "intro": {
+  "title": "Početnik čeka naređenje. *Partner postavlja pitanja.*",
+  "steps": [
+   "Otvori ChatGPT i opiši svoju situaciju.",
+   "Kopiraj prompt sa slajda koji ti treba.",
+   "Sve u [zagradama] zameni svojim rečima.",
+   "Odgovori na njegova pitanja. Tu nastaje magija."
+  ],
+  "footnote": "Radi u ChatGPT-u, Claude-u i Gemini-ju."
+ },
+ "items": [
+  {
+   "title": "Partner za razmišljanje",
+   "when": "Imaš problem, a ne znaš odakle da kreneš.",
+   "prompt": "Ne odgovaraj odmah. Prvo mi postavi 3 pitanja koja će ti pomoći da shvatiš šta stvarno želim da rešim. Tek kad odgovorim, daj mi rešenje. Moj problem: [OPIŠI PROBLEM].",
+   "example": "„1. Šta bi za tebe bio uspeh za 3 meseca? 2. Koliko vremena imaš nedeljno? 3. Šta si već probao?”"
+  },
+  {
+   "title": "Testiraj ideju",
+   "when": "Zaljubio si se u ideju i ne vidiš mane.",
+   "prompt": "Budi strog investitor. Moja ideja je [IDEJA]. Navedi 3 najveća razloga zbog kojih bi mogla da propadne i za svaki predloži kako da ga proverim za manje od nedelju dana.",
+   "example": "„Rizik 1: niko ne bi platio. Provera: napravi stranicu sa cenom i vidi da li se iko prijavi.”"
+  },
+  {
+   "title": "Plan unazad",
+   "when": "Imaš veliki cilj, a nemaš korake.",
+   "prompt": "Moj cilj je [CILJ] do [DATUM]. Kreni od dana kad je cilj ostvaren i idi unazad. Šta mora da bude gotovo mesec ranije, nedelju ranije i šta radim sutra ujutru?",
+   "example": "„Mesec ranije: 20 kupaca na listi čekanja. Nedelju ranije: gotova ponuda. Sutra: napiši 5 poruka.”"
+  },
+  {
+   "title": "Pametnija odluka",
+   "when": "Biraš između dve opcije i vrtiš se u krug.",
+   "prompt": "Biram između [OPCIJA A] i [OPCIJA B]. Napravi tabelu sa prednostima, manama i rizicima. Zatim mi postavi jedno pitanje koje će razjasniti šta mi je zaista važnije i preporuči izbor.",
+   "example": "„Pitanje: da li ti je sada važnija sigurnost ili brži rast? Ako sigurnost, biraj A.”"
+  },
+  {
+   "title": "Skrivene prilike",
+   "when": "Radiš isto što i svi oko tebe.",
+   "prompt": "Radim kao [POSAO / BIZNIS]. Koje 3 prilike ljudi u mojoj oblasti najčešće propuštaju? Za svaku napiši zašto je propuštaju i prvi korak da je iskoristim.",
+   "example": "„Prilika: stari klijenti. Svi jure nove, a niko ne pita stare da li im treba još nešto.”"
+  },
+  {
+   "title": "Nauči veštinu brzo",
+   "when": "Hoćeš da naučiš nešto, a nemaš mnogo vremena.",
+   "prompt": "Hoću da naučim [VEŠTINU] za 30 dana, 30 minuta dnevno. Koji 20% znanja daje 80% rezultata? Napravi plan po nedeljama i jedan mali zadatak za svaki dan.",
+   "example": "„Nedelja 1: osnove i 3 mala projekta. Dan 1: napravi svoj prvi primer za 30 minuta.”"
+  },
+  {
+   "title": "Objasni jednostavno",
+   "when": "Čitaš nešto komplikovano i ništa ti nije jasno.",
+   "prompt": "Objasni mi [TEMU] kao da imam 11 godina. Koristi jedan primer iz svakodnevnog života. Na kraju mi postavi 2 pitanja da proveriš da li sam razumeo.",
+   "example": "„Inflacija je kad isti džeparac kupi manje sladoleda nego prošle godine.”"
+  },
+  {
+   "title": "Iskrena kritika",
+   "when": "Napisao si nešto i misliš da je dobro.",
+   "prompt": "Pročitaj moj tekst kao strog urednik. Pokaži mi 3 najslabija mesta, objasni zašto ne rade i predloži bolju verziju svakog. Ne hvali me. Tekst: [TEKST].",
+   "example": "„Slabo mesto 1: prva rečenica ne kaže zašto bi neko čitao dalje. Bolje: počni od problema.”"
+  },
+  {
+   "title": "Prvi korak danas",
+   "when": "Zadatak je toliko veliki da ga odlažeš.",
+   "prompt": "Moram da uradim [ZADATAK]. Razbij ga na korake od najviše 15 minuta. Označi jedan korak koji mogu da uradim odmah, čak i kad nemam volje.",
+   "example": "„Odmah: otvori prazan dokument i napiši samo naslov i 3 tačke. To je sve.”"
+  },
+  {
+   "title": "Stručnjak u džepu",
+   "when": "Treba ti savet, a nemaš koga da pitaš.",
+   "prompt": "Ponašaj se kao [STRUČNJAK] sa 20 godina iskustva. Pre saveta me intervjuiši: pitaj me jedno po jedno pitanje dok ne budeš siguran da imaš sve što ti treba. Onda mi daj konkretan plan.",
+   "example": "„Prvo pitanje: koliko novca mesečno možeš da odvojiš bez stresa?”"
+  }
+ ],
+ "cta": {
+  "headline": "Sačuvaj ovu objavu.",
+  "text": "Sledeći put kad zapneš, ne pišeš „daj mi ideju”. Otvoriš sačuvano i kopiraš pravi prompt.",
+  "question": "Hoćeš još ovakvih prompta i AI alata?",
+  "invite": "Uđi u moju zajednicu *Orca AI Studio* na Skoolu. Link je u profilu."
+ }
+}

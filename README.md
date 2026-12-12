@@ -1,6 +1,6 @@
 # Bane video-edit skills
 
-Dvanaest projektnih skillova za Baneove video formate (vertikalne i 16:9). Svaki skill ima svoj `SKILL.md`; povezane reference i primeri nalaze se u istom folderu. Korisnikove instrukcije za konkretan video uvek imaju prednost.
+Četrnaest projektnih skillova za Baneove video formate (vertikalne i 16:9) i Instagram karusele. Svaki skill ima svoj `SKILL.md`; povezane reference i primeri nalaze se u istom folderu. Korisnikove instrukcije za konkretan video uvek imaju prednost.
 
 | Skill | Format |
 | --- | --- |
@@ -16,6 +16,8 @@ Dvanaest projektnih skillova za Baneove video formate (vertikalne i 16:9). Svaki
 | [just-ai-format](skills/just-ai-format/SKILL.md) | Zeleni "just AI" stil |
 | [novi-yt-editing](skills/novi-yt-editing/SKILL.md) | 16:9 YouTube stil sa dokazima na ekranu |
 | [podcast-clip-edit](skills/podcast-clip-edit/SKILL.md) | Čist podcast klip stil |
+| [carousel-bane](skills/carousel-bane/SKILL.md) | Instagram karusel za @orca.ai.bane, crno-žuti |
+| [carousel-aleksa](skills/carousel-aleksa/SKILL.md) | Instagram karusel za @orca.ai.aleksa, plavo-žuti |
 
 Folder `skills/` je spreman za instalaciju kao kolekcija Codex/Claude skillova. Skillovi opisuju postupak i izgled; izvorni snimci, eksporti i privatni mediji nisu uključeni.
 
