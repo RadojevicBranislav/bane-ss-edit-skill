@@ -11,6 +11,10 @@ The pipeline (transcript, cut, storyboard, effects layer, Remotion, no render wi
 
 Reference analysis and key frames: [references/reference-AQOA7.md](references/reference-AQOA7.md), [references/reference-frames.jpg](references/reference-frames.jpg).
 
+## Quality gate (mandatory)
+
+Before showing Bane any preview or MP4, pass the [bane-qa](../bane-qa/SKILL.md) gate: run `python ~/.claude/skills/bane-qa/scripts/check.py <cut.mp4>` on the cut voice video (again after every change to the cut), resolve every flag, then check one still per shot against its visual list. His recurring complaints are repeats, pauses, breaths, a cut-off head, text cards instead of animation and things too small to read.
+
 ## Look
 | Token | Value | Used for |
 |---|---|---|

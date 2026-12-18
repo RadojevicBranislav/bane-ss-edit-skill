@@ -1,9 +1,10 @@
 # Bane video-edit skills
 
-Četrnaest projektnih skillova za Baneove video formate (vertikalne i 16:9) i Instagram karusele. Svaki skill ima svoj `SKILL.md`; povezane reference i primeri nalaze se u istom folderu. Korisnikove instrukcije za konkretan video uvek imaju prednost.
+Petnaest projektnih skillova za Baneove video formate (vertikalne i 16:9) i Instagram karusele. Svaki skill ima svoj `SKILL.md`; povezane reference i primeri nalaze se u istom folderu. Korisnikove instrukcije za konkretan video uvek imaju prednost.
 
 | Skill | Format |
 | --- | --- |
+| [bane-qa](skills/bane-qa/SKILL.md) | **Obavezna provera pre svakog preview-a** (ponavljanja, pauze, udisaji, glas, seckanje, glava u kadru); koriste je svi skillovi za montažu |
 | [bane-2-nivoa](skills/bane-2-nivoa/SKILL.md) | Dve uporedne opcije sa labelama, logotipima i karticom teme |
 | [bane-3-nivoa-edit](skills/bane-3-nivoa-edit/SKILL.md) | Tri ocene: LOŠE, DOBRO, SUPER |
 | [bane-ss-edit](skills/bane-ss-edit/SKILL.md) | Talking head sa punim kadrom, split screen demonstracijama i titlovima |

@@ -9,6 +9,10 @@ Learned on 2026-11-13 from reference reel AQN4X (another creator's podcast clip)
 
 Reply in Serbian (latinica), short, never ask him to run commands. Bane's general rules still hold (memory `bane-brand-edit-prefs`): 1080×1920, safe zone x 60–930 / y 250–1490, show the plan first, open Remotion Studio, **never render the final without his OK**. This format deliberately **overrides** his yellow/Helvetica defaults: red title + white Inter captions, as in the reference.
 
+## Quality gate (mandatory)
+
+Before showing Bane any preview or MP4, pass the [bane-qa](../bane-qa/SKILL.md) gate: run `python ~/.claude/skills/bane-qa/scripts/check.py <cut.mp4>` on the cut voice video (again after every change to the cut), resolve every flag, then check one still per shot against its visual list. His recurring complaints are repeats, pauses, breaths, a cut-off head, text cards instead of animation and things too small to read.
+
 ## The style in one breath
 Minimal. The sentence is the content. Tight cut → reframe on every cut → red hook title until the first big reframe → small white lowercase captions under the mouth → loud, compressed voice. Nothing else: no music, no SFX, no B-roll, no zooms that move, no transitions, no emojis, no CTA card. Ends on the punchline with ~0.5s tail.
 

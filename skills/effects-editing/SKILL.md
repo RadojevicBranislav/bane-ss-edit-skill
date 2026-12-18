@@ -7,6 +7,10 @@ description: Edit Bane's raw vertical talking-head clip (iPhone .MOV / ProRes) i
 
 The full pipeline used on IMG_3834 (Nov 2026): raw 3:29 ProRes → 1:13 edit with 22 effects. Reply to Bane in Serbian (latinica), short and concrete. He is not technical; never ask him to run commands.
 
+## Quality gate (mandatory)
+
+Before showing Bane any preview or MP4, pass the [bane-qa](../bane-qa/SKILL.md) gate: run `python ~/.claude/skills/bane-qa/scripts/check.py <cut.mp4>` on the cut voice video (again after every change to the cut), resolve every flag, then check one still per shot against its visual list. His recurring complaints are repeats, pauses, breaths, a cut-off head, text cards instead of animation and things too small to read.
+
 ## Non-negotiable rules
 1. **Storyboard first, then edit.** Show the storyboard (artifact) and wait for his approval before building the Remotion edit.
 2. **Never run the final render until he says so.** Open the project in Remotion Studio and stop. Baking the effects layer (`base_fx.mp4`) is allowed and needed, since Remotion cannot run the Python effects — say clearly that it is only a layer, not the final render.
